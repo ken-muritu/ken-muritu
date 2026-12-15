@@ -43,8 +43,14 @@
 ### GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ken-muritu&show_icons=true&hide_border=true&hide_rank=true&bg_color=00000000&title_color=4FA36A&icon_color=4FA36A&text_color=8b949e" alt="GitHub stats">
-  <img height="170" src="https://streak-stats.demolab.com?user=ken-muritu&hide_border=true&background=00000000&ring=4FA36A&fire=4FA36A&currStreakNum=4FA36A&currStreakLabel=4FA36A&sideNums=8b949e&sideLabels=8b949e&dates=8b949e" alt="GitHub streak">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ken-muritu&show_icons=true&hide_border=true&hide_rank=true&bg_color=00000000&title_color=4FA36A&icon_color=4FA36A&text_color=c9d1d9">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=ken-muritu&show_icons=true&hide_border=true&hide_rank=true&bg_color=00000000&title_color=14532d&icon_color=14532d&text_color=24292f" alt="GitHub stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ken-muritu&hide_border=true&background=00000000&ring=4FA36A&fire=4FA36A&currStreakNum=c9d1d9&currStreakLabel=4FA36A&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e">
+    <img height="170" src="https://streak-stats.demolab.com?user=ken-muritu&hide_border=true&background=00000000&ring=14532d&fire=14532d&currStreakNum=24292f&currStreakLabel=14532d&sideNums=24292f&sideLabels=57606a&dates=57606a" alt="GitHub streak">
+  </picture>
 </p>
 
 More on [my repositories](https://github.com/ken-muritu?tab=repositories).
