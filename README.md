@@ -3,14 +3,37 @@
   <img alt="I build digital systems that serve. Kennedy Muritu, full-stack builder, Nairobi. Director, Daelus." src="assets/banner-light.png" width="100%">
 </picture>
 
-I build software in Nairobi for the things people here deal with every day: money, learning, farming and getting around. I run **[Daelus](https://www.daelus.co.ke)**, a small software studio.
+<p align="center">
+  <a href="https://www.muritu.top"><img src="https://img.shields.io/badge/muritu.top-14532d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.daelus.co.ke"><img src="https://img.shields.io/badge/Daelus-111111?style=for-the-badge" alt="Daelus"></a>
+  <a href="https://x.com/muri_tuu"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://www.instagram.com/muri_tuu"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
+
+---
+
+### About
+
+- Director of **[Daelus](https://www.daelus.co.ke)**, a small software studio in Nairobi.
+- I build for what people here deal with every day: **money, learning, farming and getting around**.
+- Full-stack, from the database to the phone: Next.js and TanStack on the web, Flutter and Expo on mobile, Go for services.
+- Based in Nairobi. Open to client work and collaborations: [muritu.top](https://www.muritu.top).
+
+### Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,python,go,flutter,postgres,sqlite,docker,vercel,git,linux&perline=14" alt="TypeScript, React, Next.js, Tailwind, Node, Python, Go, Flutter, Postgres, SQLite, Docker, Vercel, Git, Linux">
+</p>
 
 ### Selected work
 
-- **[Fungu](https://github.com/ken-muritu/Fungu)** · Lend to friends and run chamas without losing them. [Live](https://fungu-web.vercel.app)
-- **[Stint](https://github.com/ken-muritu/stint)** · A small, precise focus and break timer. [Live](https://focus.daelus.co.ke)
-- **[Tafari](https://github.com/ken-muritu/tafari)** · A WhatsApp AI assistant that answers only when tagged.
-- **[Daelink](https://github.com/ken-muritu/daelink)** · Mirror and control an Android phone from your laptop in one click.
-- **[Msingi](https://github.com/ken-muritu/msingi)** · A commerce framework for African business. [Live](https://msingios.vercel.app)
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[Fungu](https://github.com/ken-muritu/Fungu)** · [live](https://fungu-web.vercel.app) | Lend to friends and run chamas without losing them. Debts, guarantors and rotating payouts. | Flutter · Next.js · Turso · Solana |
+| **[Stint](https://github.com/ken-muritu/stint)** · [live](https://focus.daelus.co.ke) | A small, precise focus and break timer. Installable on phones and desktops. | Web PWA · GNOME extension |
+| **[Tafari](https://github.com/ken-muritu/tafari)** | A WhatsApp AI assistant that answers only when tagged. | Go · whatsmeow · Docker |
+| **[Daelink](https://github.com/ken-muritu/daelink)** | Mirror and control an Android phone from your laptop in one click. | scrcpy · adb · GTK |
+| **[Msingi](https://github.com/ken-muritu/msingi)** · [live](https://msingios.vercel.app) | A commerce framework for African business: M-PESA, WhatsApp, multi-tenancy. | NestJS · Prisma · Next.js |
+| **[Foveo](https://github.com/ken-muritu/foveo)** | Gaze-aware reading: sharp on the line you read, blurred elsewhere, all on-device. | Browser extension · webcam |
 
-[muritu.top](https://www.muritu.top) · [X](https://x.com/muri_tuu) · [Instagram](https://www.instagram.com/muri_tuu)
+More on [my repositories](https://github.com/ken-muritu?tab=repositories).
