@@ -4,6 +4,10 @@
 </picture>
 
 <p align="center">
+  <a href="https://www.muritu.top"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1100&color=2F7D4F&center=true&vCenter=true&width=640&height=48&lines=I+build+digital+systems+that+serve.;Money+%C2%B7+learning+%C2%B7+farming+%C2%B7+getting+around.;Flutter+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Go.;Director%2C+Daelus.+Nairobi%2C+Kenya." alt="I build digital systems that serve. Money, learning, farming, getting around. Director, Daelus. Nairobi."></a>
+</p>
+
+<p align="center">
   <a href="https://www.muritu.top"><img src="https://img.shields.io/badge/muritu.top-14532d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.daelus.co.ke"><img src="https://img.shields.io/badge/Daelus-111111?style=for-the-badge" alt="Daelus"></a>
   <a href="https://x.com/muri_tuu"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
