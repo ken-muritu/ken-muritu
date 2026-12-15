@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.muritu.top"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1100&color=2F7D4F&center=true&vCenter=true&width=640&height=48&lines=I+build+digital+systems+that+serve.;Money+%C2%B7+learning+%C2%B7+farming+%C2%B7+getting+around.;Flutter+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Go.;Director%2C+Daelus.+Nairobi%2C+Kenya." alt="I build digital systems that serve. Money, learning, farming, getting around. Director, Daelus. Nairobi."></a>
+  <a href="https://www.muritu.top"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1100&color=4FA36A&center=true&vCenter=true&width=640&height=48&lines=Software+for+everyday+life+in+Kenya.;Money+%C2%B7+learning+%C2%B7+farming+%C2%B7+getting+around.;Flutter+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Go.;Shipping+from+Nairobi+with+Daelus." alt="I build digital systems that serve. Money, learning, farming, getting around. Director, Daelus. Nairobi."></a>
 </p>
 
 <p align="center">
