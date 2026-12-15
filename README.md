@@ -40,4 +40,11 @@
 | **[Msingi](https://github.com/ken-muritu/msingi)** · [live](https://msingios.vercel.app) | A commerce framework for African business: M-PESA, WhatsApp, multi-tenancy. | NestJS · Prisma · Next.js |
 | **[Foveo](https://github.com/ken-muritu/foveo)** | Gaze-aware reading: sharp on the line you read, blurred elsewhere, all on-device. | Browser extension · webcam |
 
+### GitHub activity
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ken-muritu&show_icons=true&hide_border=true&bg_color=00000000&title_color=4FA36A&icon_color=4FA36A&text_color=8b949e&count_private=true&include_all_commits=true" alt="GitHub stats">
+  <img height="170" src="https://streak-stats.demolab.com?user=ken-muritu&hide_border=true&background=00000000&ring=4FA36A&fire=4FA36A&currStreakNum=4FA36A&currStreakLabel=4FA36A&sideNums=8b949e&sideLabels=8b949e&dates=8b949e" alt="GitHub streak">
+</p>
+
 More on [my repositories](https://github.com/ken-muritu?tab=repositories).
