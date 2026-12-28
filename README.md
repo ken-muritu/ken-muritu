@@ -4,21 +4,23 @@
 </picture>
 
 <p align="center">
-  <a href="https://linktr.ee/muri_tuu"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1100&color=4FA36A&center=true&vCenter=true&width=640&height=48&lines=Software+for+everyday+life+in+Kenya.;Money+%C2%B7+learning+%C2%B7+farming+%C2%B7+getting+around.;Flutter+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Go.;Shipping+from+Nairobi+with+Daelus." alt="I build digital systems that serve. Money, learning, farming, getting around. Director, Daelus. Nairobi."></a>
+  <a href="https://linktr.ee/muri_tuu"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1100&color=2AA39A&center=true&vCenter=true&width=640&height=48&lines=Software+Engineer;If+you+can%27t+TAKE+it%2C+I+Ken+TECH+it%21;Websites+show.+Systems+run." alt="I build digital systems that serve. Money, learning, farming, getting around. Director, Daelus. Nairobi."></a>
 </p>
 
 <p align="center">
-  <a href="https://linktr.ee/muri_tuu"><img src="https://img.shields.io/badge/Linktree-14532d?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree"></a>
+  <a href="https://linktr.ee/muri_tuu"><img src="https://img.shields.io/badge/Linktree-0E5C64?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree"></a>
 </p>
 
 ---
 
 ### About
 
-- Director of **Daelus**, a small software studio in Nairobi.
-- I build for what people here deal with every day: **money, learning, farming and getting around**.
+**Software Engineer.** If you can't TAKE it, I Ken TECH it!
+
+- Founder of **Daelus Studio**, a software studio in Nairobi. Websites show. Systems run.
+- Built by us: **Tafari, Daelink, Stint, Mdzini and ADDPlus+**.
 - Full-stack, from the database to the phone: Next.js and TanStack on the web, Flutter and Expo on mobile, Go for services.
-- Based in Nairobi. Open to client work and collaborations: [linktr.ee/muri_tuu](https://linktr.ee/muri_tuu).
+- Everything in one place: [linktr.ee/muri_tuu](https://linktr.ee/muri_tuu).
 
 ### Stack
 
@@ -45,8 +47,8 @@
     <img height="170" src="assets/stats-light.svg" alt="GitHub stats, including private work">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ken-muritu&hide_border=true&background=00000000&ring=4FA36A&fire=4FA36A&currStreakNum=c9d1d9&currStreakLabel=4FA36A&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e">
-    <img height="170" src="https://streak-stats.demolab.com?user=ken-muritu&hide_border=true&background=00000000&ring=14532d&fire=14532d&currStreakNum=24292f&currStreakLabel=14532d&sideNums=24292f&sideLabels=57606a&dates=57606a" alt="GitHub streak">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ken-muritu&hide_border=true&background=00000000&ring=2AA39A&fire=2AA39A&currStreakNum=c9d1d9&currStreakLabel=2AA39A&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e">
+    <img height="170" src="https://streak-stats.demolab.com?user=ken-muritu&hide_border=true&background=00000000&ring=0E5C64&fire=0E5C64&currStreakNum=24292f&currStreakLabel=0E5C64&sideNums=24292f&sideLabels=57606a&dates=57606a" alt="GitHub streak">
   </picture>
 </p>
 
