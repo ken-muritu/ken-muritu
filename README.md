@@ -4,24 +4,21 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.muritu.top"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1100&color=4FA36A&center=true&vCenter=true&width=640&height=48&lines=Software+for+everyday+life+in+Kenya.;Money+%C2%B7+learning+%C2%B7+farming+%C2%B7+getting+around.;Flutter+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Go.;Shipping+from+Nairobi+with+Daelus." alt="I build digital systems that serve. Money, learning, farming, getting around. Director, Daelus. Nairobi."></a>
+  <a href="https://linktr.ee/muri_tuu"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1100&color=4FA36A&center=true&vCenter=true&width=640&height=48&lines=Software+for+everyday+life+in+Kenya.;Money+%C2%B7+learning+%C2%B7+farming+%C2%B7+getting+around.;Flutter+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Go.;Shipping+from+Nairobi+with+Daelus." alt="I build digital systems that serve. Money, learning, farming, getting around. Director, Daelus. Nairobi."></a>
 </p>
 
 <p align="center">
-  <a href="https://www.muritu.top"><img src="https://img.shields.io/badge/muritu.top-14532d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.daelus.co.ke"><img src="https://img.shields.io/badge/Daelus-111111?style=for-the-badge" alt="Daelus"></a>
-  <a href="https://x.com/muri_tuu"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://www.instagram.com/muri_tuu"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://linktr.ee/muri_tuu"><img src="https://img.shields.io/badge/Linktree-14532d?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree"></a>
 </p>
 
 ---
 
 ### About
 
-- Director of **[Daelus](https://www.daelus.co.ke)**, a small software studio in Nairobi.
+- Director of **Daelus**, a small software studio in Nairobi.
 - I build for what people here deal with every day: **money, learning, farming and getting around**.
 - Full-stack, from the database to the phone: Next.js and TanStack on the web, Flutter and Expo on mobile, Go for services.
-- Based in Nairobi. Open to client work and collaborations: [muritu.top](https://www.muritu.top).
+- Based in Nairobi. Open to client work and collaborations: [linktr.ee/muri_tuu](https://linktr.ee/muri_tuu).
 
 ### Stack
 
