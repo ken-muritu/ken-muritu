@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img alt="I build digital systems that serve. Kennedy Muritu, full-stack builder, Nairobi. Director, Daelus." src="assets/banner-light.png" width="100%">
+  <img alt="Websites show. Systems run. Daelus Studio. Built by us: Tafari, Daelink, Stint, Mdzini, ADDPlus+." src="assets/banner-light.png" width="100%">
 </picture>
 
 <p align="center">
