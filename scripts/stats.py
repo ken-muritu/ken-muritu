@@ -18,7 +18,7 @@ rows = [
     ("Repositories", repos["totalCount"]),
     ("Stars earned", sum(n["stargazerCount"] for n in repos["nodes"])),
 ]
-THEMES = {"dark": ("#4FA36A", "#c9d1d9"), "light": ("#14532d", "#24292f")}
+THEMES = {"dark": ("#2AA39A", "#c9d1d9"), "light": ("#0E5C64", "#24292f")}
 for name, (accent, text) in THEMES.items():
     body = "".join(
         f'<text x="30" y="{82 + i*28}" class="l">{l}</text><text x="270" y="{82 + i*28}" class="n" text-anchor="end">{n:,}</text>'
